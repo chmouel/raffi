@@ -49,7 +49,7 @@ gumdrop = { version = "0.8.1" }
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = { version = "1.0.150", features = ["raw_value"] }
 serde_yaml = "0.9.34"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 fuzzy-matcher = "0.3.7"
 iced = { version = "0.14", features = [
   "advanced",
@@ -62,7 +62,7 @@ ureq = { version = "3", features = ["json"], optional = true }
 regex = { version = "1.12", optional = true }
 shlex = { version = "2.0", optional = true }
 schemars = { version = "1.2", features = ["derive"] }
-jsonschema = { version = "0.64.1", default-features = false, optional = true }
+jsonschema = { version = "0.65.0", default-features = false, optional = true }
 chrono = { version = "0.4.45", default-features = false, features = [
   "clock",
 ], optional = true }
@@ -89,7 +89,7 @@ rusqlite = { version = "0.43.0", features = [
   "bundled",
   "hooks",
 ], optional = true }
-resvg = { version = "0.50", optional = true }
+resvg = { version = "0.51", optional = true }
 image = { version = "0.25", default-features = false, features = [
   "png",
   "jpeg",
